@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  postgres-analyzer:
+    build: .
+    container_name: postgres-workload-analyzer
+    volumes:
+      - ./results:/app/results
+    environment:
+      - PYTHONUNBUFFERED=1
+    stdin_open: true
+    tty: true
