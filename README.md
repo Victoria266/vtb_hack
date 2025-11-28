@@ -86,25 +86,3 @@ python main.py
 - numpy>=1.21.0
 
 
-## Архитектура проекта
-
-   postgres_analyzer/
-├── main.py                 # Главный запускающий файл
-├── database/              # Модуль работы с БД
-│   ├── demo_db.py        # Демонстрационная БД
-│   └── models.py         # Модели данных
-├── workloads/            # Генераторы нагрузки
-│   ├── oltp_generator.py
-│   ├── olap_generator.py
-│   └── mixed_generator.py
-├── analysis/             # Аналитика и классификация
-│   ├── classifier.py     # Классификатор профилей
-│   ├── metrics_calculator.py
-│   └── normalizer.py
-├── visualization/        # Визуализация результатов
-│   └── plotter.py
-├── config/              # Конфигурации
-│   └── profiles.py      # 9 профилей нагрузки
-└── utils/               # Вспомогательные утилиты
-    ├── dependencies.py
-    └── graceful_killer.py
